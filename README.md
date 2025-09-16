@@ -13,3 +13,5 @@ Open in Google Colab:
 - Add date filters
 - Multiple KPI tabs
 - Deploy to Hugging Face Spaces
+
+Link to Dashboard [here](https://57cf8729cf12.ngrok-free.app/)
